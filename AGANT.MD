@@ -19,6 +19,8 @@ The browser frontend is the sibling project `../my-streamer`. Its own `AGENTS.md
 
 ## API routes
 
+- `GET /api/isAlive` — lightweight component liveness probe.
+
 - `GET /api/streams` — all live channels and categories.
 - `GET /api/streams?category=<id-or-title>` — channels in one category.
 - `GET /api/streams?q=<text>` — search by channel, title, tagline, or category.
@@ -72,3 +74,4 @@ Frontend commands, run from `../my-streamer`: `npm.cmd run dev` and `npm.cmd run
 ## Notes for changes
 
 When changing API response shapes, update the frontend consumer and both project guides. When changing environment variables, update `src/config/env.ts` and `.env.example`. Keep request logs free of query secrets and never include token values in errors.
+
